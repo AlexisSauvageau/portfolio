@@ -1,5 +1,49 @@
 export const initialProjects = [
     {
+        id: 13,
+        title: {
+            fr: "Application de restaurants",
+            en: "Restaurants application"
+        },
+        type: {
+            fr: "Nuit de l'Info",
+            en: "IT hackathon"
+        },
+        enterprise: {
+            fr: "Axopen",
+            en: "Axopen"
+        },
+        desc: {
+            fr: "Application web façon Tinder permettant aux employés d'Axopen de swiper sur des restaurants pour trouver un consensus, se regrouper par affinités et s'organiser simplement pour la pause déjeuner (chat intégré, visibilité en temps réel des groupes).",
+            en: "Tinder-style web application allowing Axopen employees to swipe on restaurants to find a consensus, group by affinities and simply organize themselves for lunch breaks (integrated chat, real-time visibility of groups)."
+        },
+        tags: ["React", "Web", "Mobile"],
+        year: 2026,
+        dates: {
+            fr: "mai 2026",
+            en: "May 2026"
+        },
+        area: "Web",
+        icon: "icons/axoregal.svg",
+        team: 5,
+        languages: ["TypeScript"],
+        tools: [
+            {
+                fr: "React (bibliothèque JS pour construire des interfaces dynamiques et réactives)",
+                en: "React (JS library to build dynamic and responsive interfaces)"
+            },
+            {
+                fr: "Supabase (Backend-as-a-Service open source offrant base de données PostgreSQL, authentification et API temps réel)",
+                en: "Supabase (open-source Backend-as-a-service offering PostgreSQL database, authentication and real-time API)"
+            },
+            {
+                fr: "SCSS (préprocesseur CSS qui ajoute variables, imbrications et fonctions pour un stylage plus structuré)",
+                en: "SCSS (CSS preprocessor that adds variables, nests, and functions for more structured styling)"
+            }
+        ],
+        images: ["axoregal.png", "axoregal2.png"]
+    },
+    {
         id: 12,
         title: {
             fr: "Jeu mobile de type Arcade Shooter",
