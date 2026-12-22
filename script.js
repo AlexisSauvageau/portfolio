@@ -232,6 +232,25 @@ function getPageRange(current, total, delta = 1){
     return range;
 }
 
+// met à jour le scroll des images du projet
+function updateCarousel(img_container) {
+    const items = img_container.querySelectorAll('a');
+
+    const center = img_container.scrollLeft
+        + img_container.clientWidth / 2;
+
+    items.forEach(item => {
+        const itemCenter = item.offsetLeft + item.offsetWidth / 2;
+        const distance = Math.abs(center - itemCenter);
+
+        if (distance < item.offsetWidth / 2) {
+            item.style.transform = 'scale(1)';
+        } else {
+            item.style.transform = 'scale(0.8)';
+        }
+    });
+}
+
 function openModal(id){
     const p = projects.find(x => x.id == id); 
     if(!p){
@@ -288,6 +307,8 @@ function openModal(id){
         modalImages.innerHTML = '';
         modalImages.style.display = 'none';
     }
+
+    modalImages.addEventListener('scroll', updateCarousel(modalImages));
 
     backdrop.style.display='flex'; 
     backdrop.setAttribute('aria-hidden','false');

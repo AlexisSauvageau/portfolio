@@ -490,21 +490,51 @@ header.mainhead .controls{
 }
 
 .modal-images {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 12px 0;
-  justify-content: center;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 30px 10px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #5da9dd transparent;
+    scroll-padding-inline: 50%;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
 }
 
+.modal-images::-webkit-scrollbar {
+    height: 6px;
+}
+
+.modal-images::-webkit-scrollbar-thumb {
+    background: #5da9dd;
+    border-radius: 10px;
+}
+
+/* Chaque image */
+.modal-images a {
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+/* Taille des images */
 .modal-images img {
-  width: 100%;
-  max-width: 600px;
-  border-radius: 10px;
-  object-fit: cover;
-  transition: transform 0.2s ease;
+    width: auto;
+    height: auto;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
 }
-
 
 .modal-images img:hover {
   transform: scale(1.05);
